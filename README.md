@@ -1,4 +1,4 @@
-# PDF to MS Word Replication (Python)
+# MS Word Replication (Python)
 
 This project converts a given PDF document into an editable MS Word (.docx) file using Python and the python-docx library. The focus is on accurately replicating the layout, spacing, tables, and formatting of the original PDF.
 
